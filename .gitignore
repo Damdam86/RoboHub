@@ -1,0 +1,61 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+.env
+data/
+participants_clean.csv
+
+# Test coverage and reports
+coverage/
+playwright-report/
+test-results/
+*.lcov
+
+# Temporary and debug files
+*_progress.json
+*_metadata.json
+*_backup.*
+debug_*.html
+test_*.py
+test_*.js
+test_*.sql
+coucou*.py
+coucou*.ts
+bun.lockb
+
+# Data files
+*.csv
+!.vscode/*.csv
+companies_not_matched_*.csv
+investment_analysis_*.csv
+api_test_results_*.json
+*_report.json
+
+# Backup directories
+backups/
+
+# Large CSV files in scripts/Cleaning
+scripts/Cleaning/full_base*.csv
+nul
